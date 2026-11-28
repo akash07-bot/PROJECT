@@ -1,0 +1,895 @@
+{
+  "Python Basics": [
+    {
+      "name": "Variables and Data Types",
+      "keywords": [
+        "variable",
+        "variables",
+        "data",
+        "type",
+        "types",
+        "int",
+        "float",
+        "string",
+        "bool",
+        "dynamic",
+        "typing"
+      ],
+      "explanation": "Variables in Python are named containers that store data in memory. Python is dynamically typed, meaning you do not need to declare a variable's type explicitly; it is inferred at runtime. Core built-in types include int (whole numbers), float (decimals), str (text), and bool (True/False).",
+      "questions": [
+        {
+          "q": "Which built-in function returns the data type of a variable?",
+          "a": "type"
+        },
+        {
+          "q": "What is the data type of 3.14 in Python?",
+          "a": "float"
+        },
+        {
+          "q": "What is the boolean result of bool(0)?",
+          "a": "False"
+        },
+        {
+          "q": "Which function converts a string '42' into an integer?",
+          "a": "int"
+        },
+        {
+          "q": "Are variable names in Python case-sensitive? (yes/no)",
+          "a": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Lists and Tuples",
+      "keywords": [
+        "list",
+        "lists",
+        "tuple",
+        "tuples",
+        "mutable",
+        "immutable",
+        "sequence",
+        "index",
+        "append",
+        "slice"
+      ],
+      "explanation": "Both lists and tuples store ordered collections of items. Lists use square brackets [] and are mutable (can be modified after creation via append, pop, or indexing). Tuples use parentheses () and are immutable, making them faster and safe for fixed data.",
+      "questions": [
+        {
+          "q": "Which list method adds a single item to the end of a list?",
+          "a": "append"
+        },
+        {
+          "q": "Are tuples mutable or immutable?",
+          "a": "immutable"
+        },
+        {
+          "q": "What is the index of the first element in a Python list?",
+          "a": "0"
+        },
+        {
+          "q": "What index accesses the last element of a list directly?",
+          "a": "-1"
+        },
+        {
+          "q": "Which brackets are used to define a list?",
+          "a": "square"
+        }
+      ]
+    },
+    {
+      "name": "Dictionaries and Sets",
+      "keywords": [
+        "dictionary",
+        "dictionaries",
+        "dict",
+        "set",
+        "sets",
+        "key",
+        "value",
+        "hash",
+        "unique",
+        "curly"
+      ],
+      "explanation": "Dictionaries store unordered key-value pairs inside curly braces {}, allowing fast O(1) lookups by unique keys. Sets also use curly braces {} (or set()) to store unique, unordered elements and support mathematical operations like union and intersection.",
+      "questions": [
+        {
+          "q": "Which dictionary method safely retrieves a value without raising KeyError?",
+          "a": "get"
+        },
+        {
+          "q": "Can a Python set contain duplicate elements? (yes/no)",
+          "a": "no"
+        },
+        {
+          "q": "Which function creates an empty set?",
+          "a": "set"
+        },
+        {
+          "q": "Which dictionary method returns all keys?",
+          "a": "keys"
+        },
+        {
+          "q": "Are dictionary keys required to be immutable? (yes/no)",
+          "a": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Conditional Statements",
+      "keywords": [
+        "if",
+        "elif",
+        "else",
+        "condition",
+        "conditional",
+        "branching",
+        "comparison",
+        "logical",
+        "indentation"
+      ],
+      "explanation": "Conditional statements control program flow by executing code blocks only when specific boolean conditions evaluate to True. Python uses if, elif (else if), and else keywords, relying on 4-space indentation instead of curly braces to define blocks.",
+      "questions": [
+        {
+          "q": "Which keyword is used for 'else if' in Python?",
+          "a": "elif"
+        },
+        {
+          "q": "Which operator checks if two values are equal?",
+          "a": "=="
+        },
+        {
+          "q": "What does Python use to define code blocks instead of braces?",
+          "a": "indentation"
+        },
+        {
+          "q": "Which logical operator returns True only if both conditions are True?",
+          "a": "and"
+        },
+        {
+          "q": "What is the output of: True or False?",
+          "a": "True"
+        }
+      ]
+    },
+    {
+      "name": "Loops and Iteration",
+      "keywords": [
+        "loop",
+        "loops",
+        "for",
+        "while",
+        "range",
+        "break",
+        "continue",
+        "iterate",
+        "iteration"
+      ],
+      "explanation": "Loops repeat a block of code multiple times. A 'for' loop iterates over sequences like lists, strings, or range() objects, while a 'while' loop runs as long as a condition remains True. Use 'break' to exit a loop early and 'continue' to skip to the next iteration.",
+      "questions": [
+        {
+          "q": "Which keyword immediately exits a loop?",
+          "a": "break"
+        },
+        {
+          "q": "Which keyword skips the rest of the current loop iteration?",
+          "a": "continue"
+        },
+        {
+          "q": "How many numbers does range(5) generate?",
+          "a": "5"
+        },
+        {
+          "q": "What is the starting number of range(4) by default?",
+          "a": "0"
+        },
+        {
+          "q": "Which loop is best when the number of iterations is unknown?",
+          "a": "while"
+        }
+      ]
+    },
+    {
+      "name": "Functions and Scope",
+      "keywords": [
+        "function",
+        "functions",
+        "def",
+        "return",
+        "parameter",
+        "argument",
+        "scope",
+        "local",
+        "global"
+      ],
+      "explanation": "Functions are reusable blocks of code defined using the 'def' keyword. They accept inputs (parameters) and send back outputs using 'return'. Variables created inside a function have local scope and cannot be accessed outside unless declared global.",
+      "questions": [
+        {
+          "q": "Which keyword is used to define a function in Python?",
+          "a": "def"
+        },
+        {
+          "q": "What value does a function return by default if there is no return statement?",
+          "a": "None"
+        },
+        {
+          "q": "Which keyword allows modifying a global variable inside a function?",
+          "a": "global"
+        },
+        {
+          "q": "What is the variable scope inside a function called?",
+          "a": "local"
+        },
+        {
+          "q": "Which keyword sends a result back to the caller of a function?",
+          "a": "return"
+        }
+      ]
+    },
+    {
+      "name": "Strings and Slicing",
+      "keywords": [
+        "string",
+        "strings",
+        "str",
+        "slice",
+        "slicing",
+        "split",
+        "join",
+        "strip",
+        "upper",
+        "lower"
+      ],
+      "explanation": "Strings are immutable sequences of Unicode characters. Python provides powerful slicing syntax [start:stop:step] to extract substrings, along with built-in methods like lower(), strip() for whitespace removal, split() to break text into lists, and join() to combine them.",
+      "questions": [
+        {
+          "q": "Which string method removes leading and trailing whitespace?",
+          "a": "strip"
+        },
+        {
+          "q": "Are Python strings mutable? (yes/no)",
+          "a": "no"
+        },
+        {
+          "q": "What does 'abc'[::-1] evaluate to?",
+          "a": "cba"
+        },
+        {
+          "q": "Which method converts a string into a list of words?",
+          "a": "split"
+        },
+        {
+          "q": "Which built-in function returns the length of a string?",
+          "a": "len"
+        }
+      ]
+    },
+    {
+      "name": "File and Exception Handling",
+      "keywords": [
+        "file",
+        "files",
+        "open",
+        "read",
+        "write",
+        "with",
+        "exception",
+        "try",
+        "except",
+        "error",
+        "csv",
+        "json"
+      ],
+      "explanation": "Python handles files using open(filename, mode), best paired with a 'with' block so files close automatically. Runtime errors (exceptions) like FileNotFoundError or ValueError are caught gracefully using try/except blocks so the program does not crash.",
+      "questions": [
+        {
+          "q": "Which file mode opens a file for writing and overwrites existing content?",
+          "a": "w"
+        },
+        {
+          "q": "Which block catches exceptions raised inside a try block?",
+          "a": "except"
+        },
+        {
+          "q": "Which keyword ensures a file is automatically closed after use?",
+          "a": "with"
+        },
+        {
+          "q": "Which file mode adds new data to the end of an existing file?",
+          "a": "a"
+        },
+        {
+          "q": "Which block runs whether an exception occurred or not?",
+          "a": "finally"
+        }
+      ]
+    }
+  ],
+  "Mathematics": [
+    {
+      "name": "Matrices and Determinants",
+      "keywords": [
+        "matrix",
+        "matrices",
+        "determinant",
+        "transpose",
+        "inverse",
+        "rank",
+        "identity",
+        "singular"
+      ],
+      "explanation": "A matrix is a rectangular array of numbers arranged in rows and columns. A square matrix has a scalar value called a determinant; if the determinant is zero, the matrix is singular and has no inverse. Swapping rows and columns produces the transpose.",
+      "questions": [
+        {
+          "q": "What is the determinant of a singular matrix?",
+          "a": "0"
+        },
+        {
+          "q": "What is the determinant of a 2x2 identity matrix?",
+          "a": "1"
+        },
+        {
+          "q": "What do you call a matrix obtained by swapping rows and columns?",
+          "a": "transpose"
+        },
+        {
+          "q": "For matrix multiplication AB to exist, columns of A must equal what of B?",
+          "a": "rows"
+        },
+        {
+          "q": "What is the trace of a 3x3 identity matrix?",
+          "a": "3"
+        }
+      ]
+    },
+    {
+      "name": "Eigenvalues and Eigenvectors",
+      "keywords": [
+        "eigenvalue",
+        "eigenvalues",
+        "eigenvector",
+        "eigenvectors",
+        "characteristic",
+        "equation",
+        "diagonalization"
+      ],
+      "explanation": "For a square matrix A, a non-zero vector v is an eigenvector if Av = λv, where the scalar λ is the corresponding eigenvalue. Eigenvalues are found by solving the characteristic equation det(A - λI) = 0.",
+      "questions": [
+        {
+          "q": "The sum of eigenvalues of a matrix equals its what?",
+          "a": "trace"
+        },
+        {
+          "q": "The product of eigenvalues of a matrix equals its what?",
+          "a": "determinant"
+        },
+        {
+          "q": "Can an eigenvector be the zero vector? (yes/no)",
+          "a": "no"
+        },
+        {
+          "q": "What are the eigenvalues of a 2x2 identity matrix? (enter single number)",
+          "a": "1"
+        },
+        {
+          "q": "If a matrix is singular, at least one eigenvalue must equal what?",
+          "a": "0"
+        }
+      ]
+    },
+    {
+      "name": "Limits and Continuity",
+      "keywords": [
+        "limit",
+        "limits",
+        "continuity",
+        "continuous",
+        "lhopital",
+        "indeterminate",
+        "infinity"
+      ],
+      "explanation": "A limit describes the value a function approaches as the input approaches a specific point. A function is continuous at x = c if f(c) is defined, the limit exists, and both are equal. L'Hôpital's rule resolves 0/0 or ∞/∞ forms using derivatives.",
+      "questions": [
+        {
+          "q": "What is the limit of sin(x)/x as x approaches 0?",
+          "a": "1"
+        },
+        {
+          "q": "What is the limit of (1 + 1/n)^n as n approaches infinity?",
+          "a": "e"
+        },
+        {
+          "q": "Which rule uses derivatives to evaluate 0/0 limits?",
+          "a": "lhopital"
+        },
+        {
+          "q": "What is the limit of 1/x as x approaches infinity?",
+          "a": "0"
+        },
+        {
+          "q": "Is f(x) = |x| continuous at x = 0? (yes/no)",
+          "a": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Differentiation",
+      "keywords": [
+        "derivative",
+        "derivatives",
+        "differentiation",
+        "chain",
+        "rule",
+        "slope",
+        "tangent",
+        "maxima",
+        "minima"
+      ],
+      "explanation": "Differentiation measures the instantaneous rate of change (slope of the tangent line) of a function. Key techniques include the power rule, product rule, quotient rule, and chain rule for composite functions. Setting f'(x) = 0 finds critical points for maxima and minima.",
+      "questions": [
+        {
+          "q": "What is the derivative of a constant?",
+          "a": "0"
+        },
+        {
+          "q": "What is the derivative of e^x with respect to x?",
+          "a": "e^x"
+        },
+        {
+          "q": "What is the derivative of sin(x)?",
+          "a": "cos(x)"
+        },
+        {
+          "q": "What is the derivative of x^2 at x = 3?",
+          "a": "6"
+        },
+        {
+          "q": "Which rule is used to differentiate composite functions f(g(x))?",
+          "a": "chain"
+        }
+      ]
+    },
+    {
+      "name": "Integration",
+      "keywords": [
+        "integral",
+        "integrals",
+        "integration",
+        "antiderivative",
+        "definite",
+        "indefinite",
+        "area",
+        "parts"
+      ],
+      "explanation": "Integration is the reverse process of differentiation (finding antiderivatives). Definite integrals compute the signed area under a curve between two limits, while indefinite integrals include an arbitrary constant of integration (+ C).",
+      "questions": [
+        {
+          "q": "What is the definite integral of any function from a to a?",
+          "a": "0"
+        },
+        {
+          "q": "What is the integral of 1/x dx (ignoring + C)?",
+          "a": "ln(x)"
+        },
+        {
+          "q": "What is the integral of 2x dx (ignoring + C)?",
+          "a": "x^2"
+        },
+        {
+          "q": "What is the integral of cos(x) dx (ignoring + C)?",
+          "a": "sin(x)"
+        },
+        {
+          "q": "What letter represents the constant added to indefinite integrals?",
+          "a": "C"
+        }
+      ]
+    },
+    {
+      "name": "Partial Derivatives",
+      "keywords": [
+        "partial",
+        "derivative",
+        "multivariable",
+        "gradient",
+        "euler",
+        "homogeneous",
+        "jacobian"
+      ],
+      "explanation": "A partial derivative differentiates a multivariable function with respect to one variable while holding all other variables constant. The vector of all first-order partial derivatives is called the gradient (∇f).",
+      "questions": [
+        {
+          "q": "When computing ∂f/∂x for f(x, y), what is y treated as?",
+          "a": "constant"
+        },
+        {
+          "q": "What is ∂/∂x (x^2 + y^3) at x = 2?",
+          "a": "4"
+        },
+        {
+          "q": "What is the vector of first-order partial derivatives called?",
+          "a": "gradient"
+        },
+        {
+          "q": "What is ∂/∂y (5x + 3y)?",
+          "a": "3"
+        },
+        {
+          "q": "For smooth functions, does ∂²f/∂x∂y equal ∂²f/∂y∂x? (yes/no)",
+          "a": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Sets and Relations",
+      "keywords": [
+        "set",
+        "relation",
+        "relations",
+        "reflexive",
+        "symmetric",
+        "transitive",
+        "equivalence",
+        "cardinality"
+      ],
+      "explanation": "A relation R on set A is a subset of A × A. An equivalence relation must satisfy three properties: reflexive (aRa), symmetric (if aRb then bRa), and transitive (if aRb and bRc then aRc), partitioning the set into disjoint equivalence classes.",
+      "questions": [
+        {
+          "q": "How many subsets does a set with 3 elements have?",
+          "a": "8"
+        },
+        {
+          "q": "A relation that is reflexive, symmetric, and transitive is called what?",
+          "a": "equivalence"
+        },
+        {
+          "q": "What is the number of elements in a finite set called?",
+          "a": "cardinality"
+        },
+        {
+          "q": "If aRb implies bRa, what is the relation called?",
+          "a": "symmetric"
+        },
+        {
+          "q": "What is the intersection of two disjoint sets called?",
+          "a": "empty"
+        }
+      ]
+    },
+    {
+      "name": "Probability Basics",
+      "keywords": [
+        "probability",
+        "bayes",
+        "conditional",
+        "independent",
+        "sample",
+        "space",
+        "event",
+        "variance"
+      ],
+      "explanation": "Probability quantifies the likelihood of an event occurring, ranging from 0 (impossible) to 1 (certain). Two events are independent if P(A ∩ B) = P(A)P(B). Bayes' theorem updates conditional probabilities when new evidence is observed.",
+      "questions": [
+        {
+          "q": "What is the sum of probabilities of all outcomes in a sample space?",
+          "a": "1"
+        },
+        {
+          "q": "What is the probability of getting heads on a fair coin toss? (decimal)",
+          "a": "0.5"
+        },
+        {
+          "q": "What is the probability of an impossible event?",
+          "a": "0"
+        },
+        {
+          "q": "If P(A) = 0.3, what is P(not A)?",
+          "a": "0.7"
+        },
+        {
+          "q": "How many total outcomes exist when rolling two six-sided dice?",
+          "a": "36"
+        }
+      ]
+    }
+  ],
+  "Digital Logic": [
+    {
+      "name": "Number Systems",
+      "keywords": [
+        "binary",
+        "decimal",
+        "octal",
+        "hexadecimal",
+        "base",
+        "radix",
+        "conversion",
+        "bit",
+        "byte"
+      ],
+      "explanation": "Digital systems operate in Binary (base 2, digits 0 and 1). Other common bases include Octal (base 8), Decimal (base 10), and Hexadecimal (base 16, using 0-9 and A-F). Converting binary to hex groups bits into nibbles of 4.",
+      "questions": [
+        {
+          "q": "What is the base (radix) of the hexadecimal number system?",
+          "a": "16"
+        },
+        {
+          "q": "What is binary 1010 in decimal?",
+          "a": "10"
+        },
+        {
+          "q": "How many bits make one byte?",
+          "a": "8"
+        },
+        {
+          "q": "Which hexadecimal letter represents the decimal value 15?",
+          "a": "F"
+        },
+        {
+          "q": "What is decimal 7 in binary?",
+          "a": "111"
+        }
+      ]
+    },
+    {
+      "name": "Binary Complements",
+      "keywords": [
+        "complement",
+        "ones",
+        "twos",
+        "signed",
+        "negative",
+        "subtraction",
+        "overflow",
+        "msb"
+      ],
+      "explanation": "Complements represent negative numbers in binary hardware. 1's complement inverts every bit (0 to 1, 1 to 0). 2's complement adds 1 to the 1's complement, eliminating negative zero and allowing subtraction using standard adder circuits.",
+      "questions": [
+        {
+          "q": "What is the 1's complement of binary 1010?",
+          "a": "0101"
+        },
+        {
+          "q": "What is the 2's complement of binary 0100?",
+          "a": "1100"
+        },
+        {
+          "q": "In signed binary numbers, what does an MSB of 1 indicate? (positive/negative)",
+          "a": "negative"
+        },
+        {
+          "q": "Which complement system has only one representation for zero? (1s/2s)",
+          "a": "2s"
+        },
+        {
+          "q": "To get 2's complement from 1's complement, which number do you add?",
+          "a": "1"
+        }
+      ]
+    },
+    {
+      "name": "Logic Gates",
+      "keywords": [
+        "gate",
+        "gates",
+        "and",
+        "or",
+        "not",
+        "nand",
+        "nor",
+        "xor",
+        "xnor",
+        "universal"
+      ],
+      "explanation": "Logic gates are basic electronic building blocks implementing Boolean functions. NAND and NOR are called universal gates because any Boolean expression or other gate can be constructed using only NAND or only NOR gates. XOR outputs 1 when inputs differ.",
+      "questions": [
+        {
+          "q": "Which gate outputs 1 only when all its inputs are 1?",
+          "a": "AND"
+        },
+        {
+          "q": "Which gate acts as a logical inverter?",
+          "a": "NOT"
+        },
+        {
+          "q": "Which gate outputs 1 only when its two inputs are different?",
+          "a": "XOR"
+        },
+        {
+          "q": "Are NAND and NOR called universal gates? (yes/no)",
+          "a": "yes"
+        },
+        {
+          "q": "What is the output of an OR gate when inputs are 0 and 1?",
+          "a": "1"
+        }
+      ]
+    },
+    {
+      "name": "Boolean Algebra",
+      "keywords": [
+        "boolean",
+        "algebra",
+        "demorgan",
+        "law",
+        "laws",
+        "minterm",
+        "maxterm",
+        "sop",
+        "pos"
+      ],
+      "explanation": "Boolean algebra simplifies digital circuits using identities like A + 0 = A, A · 1 = A, and A + A' = 1. De Morgan's Laws state that (A · B)' = A' + B' and (A + B)' = A' · B', converting ANDs to ORs and vice versa.",
+      "questions": [
+        {
+          "q": "In Boolean algebra, what does A + 1 simplify to?",
+          "a": "1"
+        },
+        {
+          "q": "In Boolean algebra, what does A · 0 simplify to?",
+          "a": "0"
+        },
+        {
+          "q": "In Boolean algebra, what does A + A simplify to?",
+          "a": "A"
+        },
+        {
+          "q": "What is a standard product term containing all variables called?",
+          "a": "minterm"
+        },
+        {
+          "q": "What does (A')' simplify to?",
+          "a": "A"
+        }
+      ]
+    },
+    {
+      "name": "Karnaugh Maps (K-Maps)",
+      "keywords": [
+        "kmap",
+        "karnaugh",
+        "map",
+        "gray",
+        "code",
+        "group",
+        "quad",
+        "octet",
+        "dont",
+        "care"
+      ],
+      "explanation": "A Karnaugh Map (K-Map) is a graphical grid used to minimize Boolean expressions without algebraic manipulation. Adjacent cells differ by only one bit (Gray code ordering). Minterms are grouped in powers of 2 (1, 2, 4, 8) to eliminate variables.",
+      "questions": [
+        {
+          "q": "Which binary code ordering is used to label K-Map rows and columns?",
+          "a": "Gray"
+        },
+        {
+          "q": "How many cells are in a 3-variable K-Map?",
+          "a": "8"
+        },
+        {
+          "q": "How many variables are eliminated when grouping a quad (4 cells) in a K-Map?",
+          "a": "2"
+        },
+        {
+          "q": "How many cells are in a 4-variable K-Map?",
+          "a": "16"
+        },
+        {
+          "q": "Can K-Map groups wrap around the edges of the grid? (yes/no)",
+          "a": "yes"
+        }
+      ]
+    },
+    {
+      "name": "Combinational Circuits",
+      "keywords": [
+        "combinational",
+        "adder",
+        "half",
+        "full",
+        "multiplexer",
+        "mux",
+        "decoder",
+        "encoder"
+      ],
+      "explanation": "Combinational circuits produce outputs that depend solely on current inputs (no memory). Key examples include Half/Full Adders for binary addition, Multiplexers (MUX) for data selection, and Decoders that activate one of 2^n output lines from n inputs.",
+      "questions": [
+        {
+          "q": "Which gate produces the Sum output in a Half Adder?",
+          "a": "XOR"
+        },
+        {
+          "q": "Which gate produces the Carry output in a Half Adder?",
+          "a": "AND"
+        },
+        {
+          "q": "How many select lines does an 8:1 Multiplexer require?",
+          "a": "3"
+        },
+        {
+          "q": "How many output lines does a 3-to-8 Decoder have?",
+          "a": "8"
+        },
+        {
+          "q": "Do combinational circuits contain memory elements? (yes/no)",
+          "a": "no"
+        }
+      ]
+    },
+    {
+      "name": "Flip-Flops and Latches",
+      "keywords": [
+        "flip",
+        "flop",
+        "latch",
+        "sequential",
+        "sr",
+        "jk",
+        "d",
+        "t",
+        "clock",
+        "edge",
+        "race"
+      ],
+      "explanation": "Flip-flops are 1-bit edge-triggered memory elements used in sequential circuits. Common types are SR (Set-Reset), D (Data/Delay), JK (resolves SR's invalid 1,1 state by toggling), and T (Toggle). Latches are level-triggered, whereas flip-flops respond to clock edges.",
+      "questions": [
+        {
+          "q": "How many bits of data can a single flip-flop store?",
+          "a": "1"
+        },
+        {
+          "q": "Which flip-flop is commonly used as a delay or data storage element?",
+          "a": "D"
+        },
+        {
+          "q": "What happens in a JK flip-flop when both J=1 and K=1?",
+          "a": "toggle"
+        },
+        {
+          "q": "Are flip-flops edge-triggered or level-triggered?",
+          "a": "edge"
+        },
+        {
+          "q": "Which input combination is invalid/forbidden in an SR latch?",
+          "a": "11"
+        }
+      ]
+    },
+    {
+      "name": "Registers and Counters",
+      "keywords": [
+        "register",
+        "shift",
+        "counter",
+        "ripple",
+        "synchronous",
+        "asynchronous",
+        "mod",
+        "ring"
+      ],
+      "explanation": "Registers are groups of flip-flops storing multi-bit words, with Shift Registers moving bits left or right per clock pulse. Counters cycle through predefined states; asynchronous (ripple) counters clock flip-flops sequentially, while synchronous counters share a common clock.",
+      "questions": [
+        {
+          "q": "How many flip-flops are required to build a 4-bit register?",
+          "a": "4"
+        },
+        {
+          "q": "What is the maximum number of states in a 3-bit binary counter?",
+          "a": "8"
+        },
+        {
+          "q": "What is an asynchronous counter also commonly called?",
+          "a": "ripple"
+        },
+        {
+          "q": "How many flip-flops are needed for a MOD-16 counter?",
+          "a": "4"
+        },
+        {
+          "q": "Shifting a binary number left by 1 bit multiplies it by what number?",
+          "a": "2"
+        }
+      ]
+    }
+  ]
+}
